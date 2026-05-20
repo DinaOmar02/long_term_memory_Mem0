@@ -1,0 +1,10 @@
+dspy==2.6.27
+litellm>=1.67.0
+pydantic==2.9.0
+pydantic-settings==2.2.1
+google-generativeai==0.8.5
+aiohttp>=3.10.0
+python-dotenv==1.0.1
+numpy==2.2.4
+
+qdrant-client
